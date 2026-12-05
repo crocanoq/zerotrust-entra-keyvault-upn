@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: https://login.microsoftonline.com/5f95581d-3961-4a66-a1e5-32f57b9687b1/v2.0
+          audiences:
+            - api://7681f0d6-aa91-4d92-85b3-e9e299b513c7
+            - 7681f0d6-aa91-4d92-85b3-e9e299b513c7
+
+azure:
+  keyvault:
+    uri: https://kv-zerotrust-upn2026.vault.azure.net/
